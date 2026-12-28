@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PresScan</title>
+  <script>
+  window.addEventListener('error', (e) => {
+    const box = document.createElement('pre');
+    box.style.cssText = 'color:red;white-space:pre-wrap;padding:16px';
+    box.textContent = e.message || 'Failed to load: ' + (e.target.src || e.target.href);
+    document.documentElement.append(box);
+  }, true);
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
